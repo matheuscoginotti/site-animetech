@@ -1,0 +1,145 @@
+Passo 2: Colar o Código
+Copie o código abaixo e cole dentro do arquivo. Eu já configurei as cores, as fontes e o estilo "Magical/Anime" baseado na sua imagem:
+
+html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeTech 4 | O Próximo Nível</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'at-pink': '#FF77B4',
+                        'at-blue': '#00CCFF',
+                        'at-gold': '#FFD700',
+                        'at-dark': '#1a1a2e',
+                    },
+                    fontFamily: {
+                        'sans': ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8f9fa; }
+        .glass {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .glow-pink { box-shadow: 0 0 20px rgba(255, 119, 180, 0.6); }
+        .glow-blue { box-shadow: 0 0 20px rgba(0, 204, 255, 0.6); }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navegação -->
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center glass">
+        <div class="text-2xl font-black text-white tracking-tighter">ANIMETECH <span class="text-at-pink">4</span></div>
+        <div class="hidden md:flex space-x-8 font-bold">
+            <a href="#home" class="hover:text-at-pink transition">Home</a>
+            <a href="#programacao" class="hover:text-at-pink transition">Programação</a>
+            <a href="#noticias" class="hover:text-at-pink transition">Notícias</a>
+            <a href="#galeria" class="hover:text-at-pink transition">Galeria</a>
+        </div>
+        <a href="#ingressos" class="bg-at-gold text-black px-6 py-2 rounded-full font-bold hover:scale-105 transition transform">Ingressos</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-b from-at-blue to-at-pink">
+        <!-- Círculos de brilho de fundo -->
+        <div class="absolute w-96 h-96 bg-white opacity-10 rounded-full blur-3xl -top-10 -left-10"></div>
+        <div class="absolute w-96 h-96 bg-at-pink opacity-20 rounded-full blur-3xl -bottom-10 -right-10"></div>
+
+        <div class="container mx-auto px-6 flex flex-col items-center text-center z-10">
+            <h1 class="text-7xl md:text-9xl font-black text-white drop-shadow-2xl animate__animated animate__zoomIn">
+                ANIMETECH <span class="text-white">4</span>
+            </h1>
+            <p class="text-xl md:text-3xl text-white mt-4 mb-8 max-w-2xl font-light">
+                Prepare-se para uma experiência mágica de anime, tecnologia e cultura geek.
+            </p>
+            
+            <!-- Placeholder do Mascote -->
+            <div class="relative mb-12">
+                <img src="https://via.placeholder.com/400x400?text=Mascote+Aqui" alt="Mascote Animetech" class="w-64 h-64 md:w-96 md:h-96 object-contain floating border-4 border-white rounded-full shadow-2xl">
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-4">
+                <a href="#ingressos" class="bg-at-gold text-black px-10 py-4 rounded-full text-xl font-black glow-pink hover:scale-110 transition">COMPRAR INGRESSO</a>
+                <a href="#programacao" class="bg-white text-at-blue px-10 py-4 rounded-full text-xl font-black hover:bg-gray-100 transition">VER PROGRAMAÇÃO</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Programação -->
+    <section id="programacao" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center mb-16 text-gray-900">PROGRAMAÇÃO</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 p-8 rounded-3xl border-b-8 border-at-blue hover:shadow-xl transition">
+                    <span class="bg-at-blue text-white px-3 py-1 rounded-full text-sm">10:00 - 12:00</span>
+                    <h3 class="text-2xl font-bold mt-4">Abertura Oficial</h3>
+                    <p class="text-gray-600 mt-2">Acompanhe o início das atividades com música e apresentações especiais.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-gray-50 p-8 rounded-3xl border-b-8 border-at-pink hover:shadow-xl transition">
+                    <span class="bg-at-pink text-white px-3 py-1 rounded-full text-sm">14:00 - 16:00</span>
+                    <h3 class="text-2xl font-bold mt-4">Painel de Convidados</h3>
+                    <p class="text-gray-600 mt-2">Encontro exclusivo com os artistas e dubladores do evento.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-gray-50 p-8 rounded-3xl border-b-8 border-at-gold hover:shadow-xl transition">
+                    <span class="bg-at-gold text-white px-3 py-1 rounded-full text-sm">18:00 - 20:00</span>
+                    <h3 class="text-2xl font-bold mt-4">Show de Cosplay</h3>
+                    <p class="text-gray-600 mt-2">O maior desfile de personagens da região com premiações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Notícias (Grid) -->
+    <section id="noticias" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center mb-16">NOTÍCIAS</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg">
+                    <div class="h-48 bg-at-blue"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Novas Parcerias Confirmadas!</h3>
+                        <p class="text-gray-600 mt-2">Confira as marcas que estarão presentes no AnimeTech 4...</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg">
+                    <div class="h-48 bg-at-pink"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Line-up de Música Revelado</h3>
+                        <p class="text-gray-600 mt-2">As bandas e DJs que vão animar o palco principal...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-at-dark text-white py-10 text-center">
+        <p>&copy; 2024 AnimeTech 4 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
